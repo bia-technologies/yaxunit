@@ -48,6 +48,7 @@
   <commonModules>CommonModule.ОМ_ЮТГенераторКодаСлужебныйСервер</commonModules>
   <commonModules>CommonModule.ОМ_ЮТест</commonModules>
   <commonModules>CommonModule.ОМ_ЮТестПереопределяемый</commonModules>
+  <commonModules>CommonModule.ОМ_ЮТДымовыеТесты</commonModules>
   <commonModules>CommonModule.ОМ_ЮТЗависимостиСлужебный</commonModules>
   <commonModules>CommonModule.ОМ_ЮТЗапросы</commonModules>
   <commonModules>CommonModule.ОМ_ЮТИсполнительСлужебныйКлиент</commonModules>
