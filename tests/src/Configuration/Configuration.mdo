@@ -49,6 +49,7 @@
   <commonModules>CommonModule.ОМ_ЮТест</commonModules>
   <commonModules>CommonModule.ОМ_ЮТестПереопределяемый</commonModules>
   <commonModules>CommonModule.ОМ_ЮТЗависимостиСлужебный</commonModules>
+  <commonModules>CommonModule.ОМ_ЮТЗависимостиСлужебныйКлиент</commonModules>
   <commonModules>CommonModule.ОМ_ЮТЗапросы</commonModules>
   <commonModules>CommonModule.ОМ_ЮТИсполнительСлужебныйКлиент</commonModules>
   <commonModules>CommonModule.ОМ_ЮТИсполнительСлужебныйКлиентСервер</commonModules>
@@ -76,6 +77,7 @@
   <commonModules>CommonModule.ОМ_ЮТПредикаты</commonModules>
   <commonModules>CommonModule.ОМ_ЮТПредикатыСлужебныйКлиентСервер</commonModules>
   <commonModules>CommonModule.ОМ_ЮТРаботаСТекстом</commonModules>
+  <commonModules>CommonModule.ОМ_ЮТРазрешениеЗависимостейСлужебныйКлиент</commonModules>
   <commonModules>CommonModule.ОМ_ЮТРегистрацияОшибок</commonModules>
   <commonModules>CommonModule.ОМ_ЮТСостояниеИсполненияТестовСлужебный</commonModules>
   <commonModules>CommonModule.ОМ_ЮТСравнениеСлужебныйКлиентСервер</commonModules>
