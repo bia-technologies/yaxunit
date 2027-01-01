@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Task xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4330dded-9c52-41ff-9cc5-0101444f48fb">
+  <producedTypes>
+    <objectType typeId="ded995a3-6f47-452d-a161-be20c221c419" valueTypeId="9bc51b3d-144a-4b6a-9689-ab17e9057658"/>
+    <refType typeId="ed4c29bd-41ec-4df8-87ae-2884fde2439b" valueTypeId="6cc8a17c-4afd-4ece-a055-1c2c9d803250"/>
+    <selectionType typeId="f10126c1-5c14-4ded-a3e3-6b5e8403e6aa" valueTypeId="3dd58300-92e7-4e9f-8caa-a07baaba1fcf"/>
+    <listType typeId="7964eb03-d866-4aa5-8a1f-c40620c28ca4" valueTypeId="7637b04d-0224-468a-b913-d18e1af6d49e"/>
+    <managerType typeId="1c376b68-bedd-4cc7-a6bd-5476e1003221" valueTypeId="8310bc67-185c-45c7-a747-d720ba8f5e6d"/>
+  </producedTypes>
+  <name>Поручение</name>
+  <synonym>
+    <key>ru</key>
+    <value>Поручение</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Task.Поручение.StandardAttribute.Number</inputByString>
+  <inputByString>Task.Поручение.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <descriptionLength>50</descriptionLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+</mdclass:Task>
