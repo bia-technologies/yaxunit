@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ChartOfAccounts xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c80d7121-139d-47be-b611-fa25c7d1d87d">
+  <producedTypes>
+    <objectType typeId="f3559eac-0ee0-4e9c-b6e8-ff7fba2e47f9" valueTypeId="b8ad960d-a126-4086-a5a3-6177cb40af65"/>
+    <refType typeId="b08e13d7-ee8c-4268-a62b-cb8d3057eedb" valueTypeId="a02bac95-86ab-4a2c-b566-9e258e409991"/>
+    <selectionType typeId="ab66d7a4-0aaa-4274-83e2-3e3b4c8f8883" valueTypeId="1b82740d-c994-4f97-8157-ffb430573024"/>
+    <listType typeId="ccc46f6c-d164-454e-9ae7-58deb36d24af" valueTypeId="f932baf5-d297-410e-9a5b-b504dc0b4ef7"/>
+    <managerType typeId="40554351-895d-4ece-b530-6604ee3611b8" valueTypeId="dd2d6599-fc2d-4a61-a4e5-759871c3a699"/>
+    <extDimensionTypes typeId="3267a519-1354-4ea9-9f67-6bd30691c24e" valueTypeId="8d239138-1ed2-4ec0-a2f3-7db5f6eb8a8d"/>
+    <extDimensionTypesRow typeId="fb178dc1-a1d2-4d77-b965-1a7575232246" valueTypeId="f1195010-744e-4b51-9c3d-54ea3276230d"/>
+  </producedTypes>
+  <name>БезСубконто</name>
+  <synonym>
+    <key>ru</key>
+    <value>Без субконто</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>ChartOfAccounts.БезСубконто.StandardAttribute.Code</inputByString>
+  <inputByString>ChartOfAccounts.БезСубконто.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <checkUnique>true</checkUnique>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:ChartOfAccounts>
