@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CalculationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c7746fb4-3d5a-458a-91a6-6fad2ea72203">
+  <producedTypes>
+    <selectionType typeId="6136d962-28a8-42ca-864a-f94f4914218e" valueTypeId="621c232f-651f-47b5-b2f3-88f3ba60b403"/>
+    <listType typeId="2df48e02-4dc5-44ce-baf8-0be1d808a30c" valueTypeId="e6fe677a-72ca-46a8-81e5-fe80ec8cb640"/>
+    <managerType typeId="1549138f-034c-46fa-b548-a07128363a36" valueTypeId="27be8104-4f3a-46b5-b131-0c3598e80e99"/>
+    <recordSetType typeId="4150f2dc-aa84-4ef3-99d0-037a86362814" valueTypeId="e2fb74fa-0d78-480b-b106-877ff86fd460"/>
+    <recordKeyType typeId="47572884-28c3-46bb-ba86-f91507723f4a" valueTypeId="575ee85a-d7a2-4e49-a331-1c7faaa35f2a"/>
+    <recordType typeId="f0fc68b4-223b-4971-9e1c-51bc0e22fc82" valueTypeId="2c762673-ad2e-4957-8864-70ade8d8c00e"/>
+    <recalcsType typeId="24544084-c8bc-4577-90b6-15f59144c759" valueTypeId="4126f61b-bafa-4b9a-bfb9-7fdff2b1c8e6"/>
+  </producedTypes>
+  <name>Начисления</name>
+  <synonym>
+    <key>ru</key>
+    <value>Начисления</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <periodicity>Month</periodicity>
+  <chartOfCalculationTypes>ChartOfCalculationTypes.Основной</chartOfCalculationTypes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="ced15ed8-11a8-45c4-b3c5-0c21e775dba0">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </resources>
+</mdclass:CalculationRegister>

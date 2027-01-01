@@ -276,4 +276,6 @@
   <chartsOfAccounts>ChartOfAccounts.БезСубконто</chartsOfAccounts>
   <accountingRegisters>AccountingRegister.Основной</accountingRegisters>
   <chartsOfCalculationTypes>ChartOfCalculationTypes.Основной</chartsOfCalculationTypes>
+  <calculationRegisters>CalculationRegister.Начисления</calculationRegisters>
+  <tasks>Task.Поручение</tasks>
 </mdclass:Configuration>
