@@ -273,6 +273,7 @@
   <chartsOfCharacteristicTypes>ChartOfCharacteristicTypes.ВидыСубконто</chartsOfCharacteristicTypes>
   <chartsOfCharacteristicTypes>ChartOfCharacteristicTypes.ВидыХарактеристик</chartsOfCharacteristicTypes>
   <chartsOfAccounts>ChartOfAccounts.Основной</chartsOfAccounts>
+  <chartsOfAccounts>ChartOfAccounts.БезСубконто</chartsOfAccounts>
   <accountingRegisters>AccountingRegister.Основной</accountingRegisters>
   <chartsOfCalculationTypes>ChartOfCalculationTypes.Основной</chartsOfCalculationTypes>
 </mdclass:Configuration>
