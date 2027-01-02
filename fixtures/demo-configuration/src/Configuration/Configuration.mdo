@@ -274,5 +274,6 @@
   <chartsOfCharacteristicTypes>ChartOfCharacteristicTypes.ВидыХарактеристик</chartsOfCharacteristicTypes>
   <chartsOfAccounts>ChartOfAccounts.Основной</chartsOfAccounts>
   <accountingRegisters>AccountingRegister.Основной</accountingRegisters>
+  <accountingRegisters>AccountingRegister.СКорреспонденцией</accountingRegisters>
   <chartsOfCalculationTypes>ChartOfCalculationTypes.Основной</chartsOfCalculationTypes>
 </mdclass:Configuration>

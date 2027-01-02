@@ -107,6 +107,7 @@
   <registerRecordsDeletion>AutoDelete</registerRecordsDeletion>
   <registerRecordsWritingOnPost>WriteModified</registerRecordsWritingOnPost>
   <registerRecords>AccumulationRegister.ТоварныеЗапасы</registerRecords>
+  <registerRecords>AccountingRegister.СКорреспонденцией</registerRecords>
   <attributes uuid="5e5fa8b4-efa9-465a-b37b-30337414a91e">
     <name>СодержаниеОперации</name>
     <synonym>
